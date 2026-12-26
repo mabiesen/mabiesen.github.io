@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Matthew Biesen</title>
+<meta name="description" content="Tools and projects by Matthew Biesen, from workplace automation to Rails services, Python utilities and Raspberry Pi hardware.">
+<meta property="og:title" content="Projects | Matthew Biesen">
+<meta property="og:description" content="Workplace automation, Rails services, Python utilities and Raspberry Pi hardware.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mabiesen.github.io/projects.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="site-name" href="./">Matthew Biesen</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap intro">
+    <h1>Projects</h1>
+    <p>Tools I’ve built for teams at work, and things I’ve made at home to solve a problem, learn a language or put a Raspberry Pi to use.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Built on the job</h2>
+      <div class="rows">
+        <article class="row">
+          <div class="meta"><h3>Duplicate ticket filter</h3><p>Enova<br>Ruby, Jira</p></div>
+          <div class="body"><p>Monitoring systems at Enova often reported the same problem repeatedly, and each report became a new ticket for the Site Reliability Engineering team. I built an application that sat between the monitoring systems and Jira. It passed new ticket details through, and blocked identical details sent again within a short period. It eliminated over 200 tickets a month.</p></div>
+        </article>
+        <article class="row">
+          <div class="meta"><h3>Phone configuration generator</h3><p>Percipia<br>Python</p></div>
+          <div class="body">
+            <p>Takes a spreadsheet export and a template, then writes the configuration files for the phones, in text or XML. The project later moved into Percipia’s own repository.</p>
+            <p><a href="https://github.com/mabiesen/create_phone_config_files">Early version on GitHub</a></p>
+          </div>
+        </article>
+        <article class="row">
+          <div class="meta"><h3>Project cost database</h3><p>NIPSCO<br>Access, VBA</p></div>
+          <div class="body"><p>One database in place of data scattered over multiple systems, with fewer errors and less manual work.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2>Built on my own time</h2>
+      <ul class="projects">
+        <li>
+          <h3>Job Search Pipeline</h3>
+          <p>Collects postings from several job boards into one spreadsheet and filters out the ones that don’t fit. A local AI model can then score the rest against my skills and experience. I wrote the first version myself, then worked with Claude Code to expand it.</p>
+          <p class="stack">Python, pandas, Playwright, MCP, Ollama, Claude Code</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/mabiesen/rails_universal_api">Rails Universal API</a></h3>
+          <p>One service for calling third-party APIs, so each new project doesn’t need its own clients and its own copy of the credentials.</p>
+          <p class="stack">Ruby on Rails, PostgreSQL, Docker, CircleCI</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/mabiesen/bookmaker">Bookmaker</a></h3>
+          <p>A research tool for writing a book. It stores notes, pictures and summaries, and is meant to search for references across books.</p>
+          <p class="stack">Ruby on Rails</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/mabiesen/telegram_export_handler">Telegram Export Handler</a></h3>
+          <p>Loads exported Telegram messages and makes them easier to filter, sort and read, from a script or in the browser.</p>
+          <p class="stack">Python, Flask</p>
+        </li>
+        <li id="led">
+          <h3><a href="https://github.com/mabiesen/python_led_ui">LED Matrix Painter</a></h3>
+          <p>A desktop app for drawing on a 32×32 LED panel wired to a Raspberry Pi. An <a href="https://github.com/mabiesen/Android_Remote_Led_Matrix">Android version</a> streams your drawing to the panel.</p>
+          <p class="stack">Python, Tkinter, Java, Raspberry Pi</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/mabiesen/todolist_app">Kitchen To-do Display</a></h3>
+          <p>A touchscreen list designed for the kitchen wall. It shows only four tasks at a time, because long lists get ignored. New items are sent to it from another computer.</p>
+          <p class="stack">Python, sockets, Raspberry Pi</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/mabiesen/microbit_alarm_system">micro:bit Door Alarm</a></h3>
+          <p>A small sensor on each door detects movement and alerts all the others by radio.</p>
+          <p class="stack">MicroPython, BBC micro:bit</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <h2>Have a role in mind?</h2>
+    <p>I’m in Northwest Indiana and have worked both remotely and in the office. Email is the best way to reach me.</p>
+    <div class="actions">
+      <a class="button" href="mailto:mabiesen@outlook.com">mabiesen@outlook.com</a>
+      <a class="button quiet" href="https://www.linkedin.com/in/matthewbiesen">LinkedIn</a>
+      <a class="button quiet" href="https://github.com/mabiesen">GitHub</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
